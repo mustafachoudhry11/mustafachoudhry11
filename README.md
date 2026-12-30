@@ -1,4 +1,4 @@
-# Mustafa Choudhary
+# Mustafa Choudhry
 ### Security Architect | Cloud Security | Security Engineering | Detection & Response | AI Security
 
 **Engineering Security. Automating Defence. Securing the Future.**
@@ -22,7 +22,6 @@ I focus on designing practical security controls, improving detection and respon
 
 ## Certifications
 
-- CISSP
 - CISM
 - CompTIA PenTest+
 - CHFI
@@ -44,7 +43,7 @@ All portfolio examples are designed for demonstration and learning. They will us
 ## Connect
 
 - **GitHub:** [@mustafachoudhry11](https://github.com/mustafachoudhry11)
-- **LinkedIn:** [Find me on LinkedIn](https://www.linkedin.com/)
+- **LinkedIn:** [Find me on LinkedIn](https://www.linkedin.com/in/mohammed-mustafa-raza-choudhry-830518191/)
 
 ---
 
